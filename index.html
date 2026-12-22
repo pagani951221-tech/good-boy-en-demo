@@ -1,240 +1,98 @@
 <!DOCTYPE html>
-<html lang="en" class="pre">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Boy Grooming — Concept demo</title>
-<meta name="description" content="Concept demo website for a fictional dog and cat grooming studio. Not a real business.">
+<title>Good Boy Grooming | Dog and cat grooming, prices by size and coat (fictional demo)</title>
+<meta name="description" content="Demo website for a fictional dog and cat grooming studio: sample prices by size and coat, how long each groom takes, what is included and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F6F1E7">
-<script>try{if(sessionStorage.getItem('gbg-intro'))document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="theme-color" content="#1F3FC4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero.jpg">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="paw" viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="26" rx="6" ry="8" transform="rotate(-18 14 26)"/><ellipse cx="26" cy="15" rx="6" ry="8.5" transform="rotate(-6 26 15)"/><ellipse cx="39" cy="15" rx="6" ry="8.5" transform="rotate(6 39 15)"/><ellipse cx="51" cy="26" rx="6" ry="8" transform="rotate(18 51 26)"/></symbol>
-</svg>
-
-<div class="intro" aria-hidden="true">
-  <div class="intro-bubbles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="intro-in">
-    <svg class="intro-paw"><use href="#paw"/></svg>
-    <p class="intro-mark">Good Boy<span>Grooming</span></p>
-  </div>
-</div>
-<div class="progress" aria-hidden="true"><i></i></div>
-<div class="cursor hide" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"><span>Look</span></i></div>
-
-<header class="nav">
-  <a class="brand" href="#top"><svg class="brand-paw" aria-hidden="true"><use href="#paw"/></svg>Good Boy<span>Grooming</span></a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <p class="brand">Good Boy Grooming <span>Fictional demo</span></p>
+  <p class="where">48 Sample Street, Riverside. (555) 010-0148</p>
   <nav aria-label="Main">
-    <a href="#groom">How it goes</a>
-    <a href="#menu">Menu</a>
-    <a href="#need">Find a groom</a>
-    <a href="#visit">Visit</a>
+    <a href="#prices">Prices</a>
+    <a href="#extras">Extras</a>
+    <a href="#visit">On the day</a>
+    <a href="#hours">Hours</a>
   </nav>
-  <a class="btn btn-sm mag" href="#need">Find a groom</a>
 </header>
 
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-    <p class="eyebrow"><span class="tag tag-accent">Concept demo</span>Fictional dog &amp; cat grooming studio</p>
-    <h1 class="lines">
-      <span><span>Bubbles,</span></span>
-      <span class="l2"><span>blow-dry</span></span>
-      <span class="l3"><span>&amp; a <em>good boy.</em></span></span>
-    </h1>
-    <figure class="hero-img">
-      <img src="img/hero.jpg" alt="A fluffy white dog bounding across the grass, ears flying" width="1400" height="934" fetchpriority="high">
-      <span class="hero-sticker" aria-hidden="true"><svg><use href="#paw"/></svg>Dogs<br>&amp; cats</span>
-    </figure>
-    <div class="hero-foot">
-      <p class="lead reveal">A small grooming studio with one pet on the table at a time. Warm water, quiet dryers, and breaks whenever they need one.</p>
-      <div class="cta reveal">
-        <a class="btn mag" href="#need">What does my pet need?</a>
-        <a class="link" href="#groom">How a groom goes ↓</a>
-      </div>
+<main id="main">
+  <div class="intro">
+    <h1>Dog and cat grooming</h1>
+    <p>Find the coat that looks most like yours, then the size. Tap a price to see what is included. We are by appointment, one animal at a time.</p>
+  </div>
+
+  <section class="coats" id="prices" aria-label="Prices by coat and size"></section>
+  <p class="sample">All prices and times on this page are samples for a demo. If the coat turns out to be matted, we ring you before doing anything that costs more.</p>
+
+  <section class="extras" id="extras">
+    <div>
+      <h2>Nails and extras</h2>
+      <p>These can be added to any groom. Nails, ears and face tidies can also be done without a bath, and you can usually wait with your dog while we do them.</p>
+    </div>
+    <table>
+      <thead><tr><th scope="col">Service</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Nail trim</th><td>10 min</td><td>$15</td></tr>
+        <tr><th scope="row">Nails filed smooth after trimming</th><td>10 min</td><td>$8</td></tr>
+        <tr><th scope="row">Ear clean</th><td>5 min</td><td>$10</td></tr>
+        <tr><th scope="row">Face, feet and bottom tidy</th><td>25 min</td><td>$28</td></tr>
+        <tr><th scope="row">Teeth brushing, with a brush to take home</th><td>10 min</td><td>$14</td></tr>
+        <tr><th scope="row">De-shedding for heavy moulters</th><td>30 min</td><td>$25</td></tr>
+        <tr><th scope="row">Working out mats, per quarter hour</th><td>15 min</td><td>$15</td></tr>
+        <tr><th scope="row">Flea bath and comb-through</th><td>20 min</td><td>$22</td></tr>
+        <tr><th scope="row">Puppy first visit, under six months</th><td>30 min</td><td>$30</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="day" id="visit">
+    <img class="d-run" src="img/hero.jpg" alt="Curly white dog running towards the camera across grass" width="1400" height="934" loading="lazy">
+    <img class="d-bath" src="img/bath.jpg" alt="Tan bulldog in a white bath while someone holds the shower head above it" width="1100" height="1650" loading="lazy">
+    <div class="d-text">
+      <h2>On the day</h2>
+      <p>Walk your dog before you come and skip breakfast if the car makes them sick. Bring a treat they already like. We look at the coat together at the door and agree the length, because “short” means something different to everybody.</p>
+      <p>Then it is a bath, a towel, and a dryer on low. Curly dogs are brushed straight while they dry, otherwise the cut comes out uneven. Scissors for the face and feet, clippers for the body if you asked for them. Dogs that get worried have a break in the yard and we carry on after.</p>
+      <p>We send you a message about twenty minutes before the end. There is no charge for being a bit late, but we close at six and nobody wants to be the last one here.</p>
+    </div>
+    <img class="d-tub" src="img/tub.jpg" alt="Brown dachshund standing up in an empty bath and looking at the camera" width="1100" height="1650" loading="lazy">
+    <div class="d-cats">
+      <h2>Bringing a cat</h2>
+      <p>Cats come on Wednesday mornings, when there are no dogs in the building. Bring yours in a carrier with a towel that smells of home. If a cat is too upset to go on, we stop, and you only pay for the time we used.</p>
     </div>
   </section>
 
-  <!-- PROMISES -->
-  <section class="promises" aria-label="How we work">
-    <div class="promise reveal"><b>01</b><h2 class="h3">One pet at a time</h2><p>No waiting room full of barking. Your pet has the table, the groomer and the quiet to themselves.</p></div>
-    <div class="promise reveal"><b>02</b><h2 class="h3">Breaks are allowed</h2><p>A sniff, a cuddle, a sip of water. Nervous pets set the pace, not the clock.</p></div>
-    <div class="promise reveal"><b>03</b><h2 class="h3">A text when they’re ready</h2><p>No hanging around. We message you a photo the minute the bandana goes on.</p></div>
-  </section>
-
-  <!-- PINNED: the groom -->
-  <section class="groom" id="groom" aria-label="How a groom goes">
-    <div class="groom-pin">
-      <div class="groom-head">
-        <p class="eyebrow">How a groom goes</p>
-        <p class="count" aria-hidden="true"><span class="count-n">01</span><small>/ 04</small></p>
-      </div>
-      <ol class="rail" aria-hidden="true"><li>Bath</li><li>Dry</li><li>Trim</li><li>Bandana</li><i class="rail-pill"></i></ol>
-      <div class="steps">
-        <article class="step on"><h2>Bath</h2><p>Warm water, a gentle shampoo matched to their coat and skin, and a massage they will pretend not to enjoy.</p></article>
-        <article class="step"><h2>Dry</h2><p>Towel first, then a low, quiet dryer. Fluffy coats get brushed straight while they dry, so nothing tangles.</p></article>
-        <article class="step"><h2>Trim</h2><p>Scissors for faces and feet, clippers only where needed. Nails and ears get a tidy too.</p></article>
-        <article class="step"><h2>Bandana</h2><p>The best part. A fresh bandana (or a tiny bow for cats), a treat, and a photo sent to you.</p></article>
-      </div>
-      <div class="stage">
-        <div class="stage-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <button class="pop zoomable" data-full="img/bath.jpg" aria-label="Enlarge photo: bulldog in the bath with a hand shower"><img src="img/bath.jpg" alt="" width="1100" height="1650" loading="lazy"></button>
-        <button class="pop zoomable" data-full="img/dry.jpg" aria-label="Enlarge photo: Pomeranian being dried with a pink towel"><img src="img/dry.jpg" alt="" width="1100" height="734" loading="lazy"></button>
-        <button class="pop zoomable" data-full="img/trim.jpg" aria-label="Enlarge photo: long-haired cat getting a face trim"><img src="img/trim.jpg" alt="" width="1100" height="939" loading="lazy"></button>
-        <button class="pop zoomable" data-full="img/ready.jpg" aria-label="Enlarge photo: freshly groomed terrier, ready to go home"><img src="img/ready.jpg" alt="" width="1100" height="734" loading="lazy"></button>
-        <svg class="bandana" viewBox="0 0 120 70" aria-hidden="true"><path d="M4 6 Q60 14 116 6 L64 64 Q60 68 56 64 Z"/><circle cx="34" cy="20" r="3.4"/><circle cx="60" cy="38" r="3.4"/><circle cx="84" cy="20" r="3.4"/></svg>
-      </div>
+  <section class="book" id="hours">
+    <div>
+      <h2>Hours and booking</h2>
+      <p class="phone">(555) 010-0148</p>
+      <p>That is a sample number. Tell us the breed or your best guess, the weight, and when the coat was last cut. New clients usually wait about a week, Saturdays longer.</p>
     </div>
-  </section>
-
-  <!-- MENU -->
-  <section class="menu" id="menu">
-    <div class="sec-head">
-      <p class="eyebrow">The menu</p>
-      <h2 class="lines"><span><span>Four ways to</span></span><span><span><em>get clean.</em></span></span></h2>
-      <p class="note">Sample services and prices for this demo.</p>
-    </div>
-    <ul class="svcs">
-      <li class="svc reveal">
-        <button class="svc-img zoomable" data-full="img/sink.jpg" aria-label="Enlarge photo: curly puppy waiting in the grooming sink"><img src="img/sink.jpg" alt="" width="1100" height="734" loading="lazy"></button>
-        <div><h3 class="h3">Bath &amp; tidy</h3><p>Bath, blow-dry, nails, ears and a bandana. For short coats and in-between visits.</p></div>
-        <p class="svc-price"><small>from</small>$45</p>
-      </li>
-      <li class="svc reveal">
-        <button class="svc-img zoomable" data-full="img/dry.jpg" aria-label="Enlarge photo: Pomeranian in a towel"><img src="img/dry.jpg" alt="" width="1100" height="734" loading="lazy"></button>
-        <div><h3 class="h3">Full groom</h3><p>Everything in the bath, plus a brush-out and a trim to the shape you like.</p></div>
-        <p class="svc-price"><small>from</small>$75</p>
-      </li>
-      <li class="svc reveal">
-        <button class="svc-img zoomable" data-full="img/trim.jpg" aria-label="Enlarge photo: cat getting a gentle trim"><img src="img/trim.jpg" alt="" width="1100" height="939" loading="lazy"></button>
-        <div><h3 class="h3">Cat comfort groom</h3><p>A quiet room, short sessions and a groomer who speaks fluent cat.</p></div>
-        <p class="svc-price"><small>from</small>$60</p>
-      </li>
-      <li class="svc reveal">
-        <button class="svc-img zoomable" data-full="img/corgi.jpg" aria-label="Enlarge photo: corgi puppy sitting nicely"><img src="img/corgi.jpg" alt="" width="1100" height="1623" loading="lazy"></button>
-        <div><h3 class="h3">Puppy first visit</h3><p>Thirty minutes of meeting the sounds, the table and a lot of treats. A tiny bath if they’re up for it.</p></div>
-        <p class="svc-price"><small>from</small>$30</p>
-      </li>
-    </ul>
-  </section>
-
-  <!-- INTERACTIVE -->
-  <section class="need" id="need">
-    <div class="sec-head">
-      <p class="eyebrow">Find a groom</p>
-      <h2 class="lines"><span><span>What does</span></span><span><span><em>my pet need?</em></span></span></h2>
-      <p class="note">Three taps. Sample services, times and prices for this demo.</p>
-    </div>
-    <div class="nd">
-      <div class="nd-pick">
-        <fieldset>
-          <legend>1. Who’s coming in?</legend>
-          <div class="chips" id="nd-pet">
-            <button type="button" class="chip" aria-pressed="true" data-v="dog">Dog</button>
-            <button type="button" class="chip" aria-pressed="false" data-v="cat">Cat</button>
-          </div>
-        </fieldset>
-        <fieldset id="nd-size-set">
-          <legend>2. How big?</legend>
-          <div class="chips" id="nd-size">
-            <button type="button" class="chip" aria-pressed="true" data-v="s">Small <small>under 10 kg</small></button>
-            <button type="button" class="chip" aria-pressed="false" data-v="m">Medium <small>10–25 kg</small></button>
-            <button type="button" class="chip" aria-pressed="false" data-v="l">Large <small>25 kg+</small></button>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend><span id="nd-coat-n">3</span>. What’s the coat like?</legend>
-          <div class="chips" id="nd-coat">
-            <button type="button" class="chip" aria-pressed="false" data-v="short">Short</button>
-            <button type="button" class="chip" aria-pressed="true" data-v="long">Long</button>
-            <button type="button" class="chip" aria-pressed="false" data-v="curly">Curly</button>
-          </div>
-        </fieldset>
-        <p class="note">Not sure? Pick the closest. We check the coat together at drop-off.</p>
-      </div>
-      <div class="nd-out" aria-live="polite">
-        <svg class="tail" viewBox="0 0 100 70" aria-hidden="true"><g class="tail-t"><path d="M40 52 C 22 44, 12 26, 20 8 C 22 2, 31 4, 29 11 C 25 26, 32 38, 48 46 Z"/></g><ellipse cx="70" cy="72" rx="42" ry="26"/></svg>
-        <p class="nd-label">We’d suggest</p>
-        <p class="nd-name" id="nd-name">Full groom</p>
-        <div class="nd-facts">
-          <p><small>On the table</small><b id="nd-time">1h 30m</b></p>
-          <p><small>Sample price</small><b id="nd-price">$75</b></p>
-        </div>
-        <p class="nd-inc-h">What’s included</p>
-        <ul class="nd-inc" id="nd-inc"></ul>
-        <p class="nd-tip" id="nd-tip"></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- DRIFT STRIP -->
-  <section class="fresh" aria-label="Fresh out of the bath">
-    <h2 class="fresh-title lines"><span><span>Fresh out</span></span><span><span><em>of the bath.</em></span></span></h2>
-    <div class="fresh-row">
-      <button class="fr zoomable" data-full="img/tub.jpg" aria-label="Enlarge photo: dachshund standing in a white bathtub"><img src="img/tub.jpg" alt="" width="1100" height="1650" loading="lazy"></button>
-      <button class="fr zoomable" data-full="img/ready.jpg" aria-label="Enlarge photo: terrier with a clean, shiny coat"><img src="img/ready.jpg" alt="" width="1100" height="734" loading="lazy"></button>
-      <button class="fr zoomable" data-full="img/corgi.jpg" aria-label="Enlarge photo: corgi puppy on an orange backdrop"><img src="img/corgi.jpg" alt="" width="1100" height="1623" loading="lazy"></button>
-      <button class="fr zoomable" data-full="img/sink.jpg" aria-label="Enlarge photo: curly puppy in the grooming sink"><img src="img/sink.jpg" alt="" width="1100" height="734" loading="lazy"></button>
-      <button class="fr zoomable" data-full="img/bath.jpg" aria-label="Enlarge photo: bulldog mid-bath"><img src="img/bath.jpg" alt="" width="1100" height="1650" loading="lazy"></button>
-    </div>
-    <p class="fresh-hint">Tap a photo to see it big</p>
-  </section>
-
-  <section class="reviews">
-    <p class="eyebrow">Reviews</p>
-    <div class="review-slot reveal">
-      <svg aria-hidden="true"><use href="#paw"/></svg>
-      <p>Your real Google reviews can appear here.</p>
-      <small>This demo shows no reviews, because the studio isn’t real.</small>
-    </div>
-  </section>
-
-  <section class="visit" id="visit">
-    <div class="sec-head">
-      <p class="eyebrow">Visit</p>
-      <h2 class="lines"><span><span>Drop off clean-ish,</span></span><span><span><em>pick up fluffy.</em></span></span></h2>
-    </div>
-    <div class="visit-grid">
-      <div class="reveal">
-        <p class="open-now" id="open-now"><i></i><span>Checking…</span></p>
-        <dl class="hours">
-          <div data-d="2,3,4,5,6"><dt>Tue – Sat</dt><dd>9:00 – 18:00</dd></div>
-          <div data-d="0"><dt>Sunday</dt><dd>10:00 – 15:00</dd></div>
-          <div data-d="1"><dt>Monday</dt><dd>Closed</dd></div>
-        </dl>
-      </div>
-      <div class="address reveal">
-        <p class="addr">48 Sample Street<br>Riverside <span class="tag">concept address</span></p>
-        <p>By appointment only, so every pet gets a calm room. Street parking out front, and a water bowl by the door.</p>
-        <a class="btn mag" href="#need">Find the right groom</a>
-      </div>
+    <div>
+      <table class="hours">
+        <caption id="open-now">Opening hours</caption>
+        <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+        <tr data-d="2,3,4,5,6"><th scope="row">Tuesday to Saturday</th><td>9 am to 6 pm</td></tr>
+        <tr data-d="0"><th scope="row">Sunday</th><td>10 am to 3 pm</td></tr>
+      </table>
+      <p>48 Sample Street, Riverside (made-up address). You can park outside for fifteen minutes to drop off.</p>
     </div>
   </section>
 </main>
 
-<footer class="foot">
-  <p class="foot-brand"><svg aria-hidden="true"><use href="#paw"/></svg>Good Boy <span>Grooming</span></p>
-  <p><strong>Concept demo — not a real business.</strong> Name, address, hours, services and prices are sample content.</p>
-  <p>Photos from <a href="https://unsplash.com">Unsplash</a> (see CREDITS.txt). Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
+<footer>
+  <p><strong>Good Boy Grooming is a fictional demo, not a real business.</strong> The name, address, phone number, hours, services and prices are samples.</p>
+  <p>Photos from <a href="https://unsplash.com">Unsplash</a>, listed in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-
-<dialog class="lightbox" id="lightbox" aria-label="Enlarged photo">
-  <img alt="" id="lb-img">
-  <button class="lb-close" type="button" aria-label="Close">×</button>
-</dialog>
-
-<script src="lenis.min.js" defer></script>
-<script src="smooth.js" defer></script>
-<script src="motion.js" defer></script>
-<script src="need.js" defer></script>
-<script src="perf.js" defer></script>
+<script src="need.js?v=2" defer></script>
 </body>
 </html>
