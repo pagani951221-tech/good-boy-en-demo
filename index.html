@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Good Boy Grooming | Dog and cat grooming, prices by size and coat (fictional demo)</title>
 <meta name="description" content="Demo website for a fictional dog and cat grooming studio: sample prices by size and coat, how long each groom takes, what is included and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
@@ -10,7 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +22,7 @@
     <a href="#prices">Prices</a>
     <a href="#extras">Extras</a>
     <a href="#visit">On the day</a>
-    <a href="#hours">Hours</a>
+    <a href="#hours"><span class="wide">Hours</span><span class="small">Book</span></a>
   </nav>
 </header>
 
@@ -35,6 +36,7 @@
   <p class="sample">All prices and times on this page are samples for a demo. If the coat turns out to be matted, we ring you before doing anything that costs more.</p>
 
   <section class="extras" id="extras">
+    <img class="small" src="img/m-corgi.jpg" alt="Corgi puppy with very large ears sitting against an orange wall" width="980" height="1200" loading="lazy">
     <div>
       <h2>Nails and extras</h2>
       <p>These can be added to any groom. Nails, ears and face tidies can also be done without a bath, and you can usually wait with your dog while we do them.</p>
@@ -43,21 +45,21 @@
       <thead><tr><th scope="col">Service</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody>
         <tr><th scope="row">Nail trim</th><td>10 min</td><td>$15</td></tr>
-        <tr><th scope="row">Nails filed smooth after trimming</th><td>10 min</td><td>$8</td></tr>
+        <tr><th scope="row">Nails filed smooth <br class="small">after trimming</th><td>10 min</td><td>$8</td></tr>
         <tr><th scope="row">Ear clean</th><td>5 min</td><td>$10</td></tr>
         <tr><th scope="row">Face, feet and bottom tidy</th><td>25 min</td><td>$28</td></tr>
-        <tr><th scope="row">Teeth brushing, with a brush to take home</th><td>10 min</td><td>$14</td></tr>
+        <tr><th scope="row">Teeth brushing, <br class="small">with a brush to take home</th><td>10 min</td><td>$14</td></tr>
         <tr><th scope="row">De-shedding for heavy moulters</th><td>30 min</td><td>$25</td></tr>
-        <tr><th scope="row">Working out mats, per quarter hour</th><td>15 min</td><td>$15</td></tr>
+        <tr><th scope="row">Working out mats, <br class="small">per quarter hour</th><td>15 min</td><td>$15</td></tr>
         <tr><th scope="row">Flea bath and comb-through</th><td>20 min</td><td>$22</td></tr>
-        <tr><th scope="row">Puppy first visit, under six months</th><td>30 min</td><td>$30</td></tr>
+        <tr><th scope="row">Puppy first visit, <br class="small">under six months</th><td>30 min</td><td>$30</td></tr>
       </tbody>
     </table>
   </section>
 
   <section class="day" id="visit">
     <img class="d-run" src="img/hero.jpg" alt="Curly white dog running towards the camera across grass" width="1400" height="934" loading="lazy">
-    <img class="d-bath" src="img/bath.jpg" alt="Tan bulldog in a white bath while someone holds the shower head above it" width="1100" height="1650" loading="lazy">
+    <picture class="d-bath"><source media="(max-width:640px)" srcset="img/m-bath.jpg" width="1080" height="1208"><img src="img/bath.jpg" alt="Tan bulldog in a white bath while someone holds the shower head above it" width="1100" height="1650" loading="lazy"></picture>
     <div class="d-text">
       <h2>On the day</h2>
       <p>Walk your dog before you come and skip breakfast if the car makes them sick. Bring a treat they already like. We look at the coat together at the door and agree the length, because “short” means something different to everybody.</p>
@@ -66,6 +68,7 @@
     </div>
     <img class="d-tub" src="img/tub.jpg" alt="Brown dachshund standing up in an empty bath and looking at the camera" width="1100" height="1650" loading="lazy">
     <div class="d-cats">
+      <img class="small" src="img/m-trim.jpg" alt="Ginger and white long-haired cat having its face trimmed with scissors" width="870" height="720" loading="lazy">
       <h2>Bringing a cat</h2>
       <p>Cats come on Wednesday mornings, when there are no dogs in the building. Bring yours in a carrier with a towel that smells of home. If a cat is too upset to go on, we stop, and you only pay for the time we used.</p>
     </div>
@@ -93,6 +96,6 @@
   <p><strong>Good Boy Grooming is a fictional demo, not a real business.</strong> The name, address, phone number, hours, services and prices are samples.</p>
   <p>Photos from <a href="https://unsplash.com">Unsplash</a>, listed in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<script src="need.js?v=2" defer></script>
+<script src="need.js?v=3" defer></script>
 </body>
 </html>
