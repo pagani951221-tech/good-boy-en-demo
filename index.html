@@ -1,101 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no3d">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.remove("no3d")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Good Boy Grooming | Dog and cat grooming, prices by size and coat (fictional demo)</title>
-<meta name="description" content="Demo website for a fictional dog and cat grooming studio: sample prices by size and coat, how long each groom takes, what is included and opening hours. Not a real business.">
+<meta name="description" content="Demo website for a fictional dog and cat grooming studio: what happens on the day, sample prices by size and coat, and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1F3FC4">
+<meta name="theme-color" content="#BCCBF3">
+<meta name="color-scheme" content="only light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..700&display=swap" rel="stylesheet">
+<script>setTimeout(()=>{const f=document.getElementById('gf');if(f&&!f.sheet){const n=f.cloneNode();n.media='print';n.onload=()=>n.media='all';f.replaceWith(n)}},1200)</script><link id="gf" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" href="dog/map.png" as="image">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <p class="brand">Good Boy Grooming <span>Fictional demo</span></p>
-  <p class="where">48 Sample Street, Riverside. (555) 010-0148</p>
-  <nav aria-label="Main">
-    <a href="#prices">Prices</a>
-    <a href="#extras">Extras</a>
-    <a href="#visit">On the day</a>
-    <a href="#hours"><span class="wide">Hours</span><span class="small">Book</span></a>
-  </nav>
+<a class="skip" href="#prices">Skip to prices</a>
+<header>
+  <a class="brand" href="#top">Good Boy Grooming <small>Fictional demo</small></a>
+  <nav aria-label="Main"><a href="#visit">On the day</a><a href="#hours">Hours</a><a class="go" href="#prices">Prices</a></nav>
 </header>
 
-<main id="main">
-  <div class="intro">
-    <h1>Dog and cat grooming</h1>
-    <p>Find the coat that looks most like yours, then the size. Tap a price to see what is included. We are by appointment, one animal at a time.</p>
-  </div>
-
-  <section class="coats" id="prices" aria-label="Prices by coat and size"></section>
-  <p class="sample">All prices and times on this page are samples for a demo. If the coat turns out to be matted, we ring you before doing anything that costs more.</p>
-
-  <section class="extras" id="extras">
-    <img class="small" src="img/m-corgi.jpg" alt="Corgi puppy with very large ears sitting against an orange wall" width="980" height="1200" loading="lazy">
-    <div>
-      <h2>Nails and extras</h2>
-      <p>These can be added to any groom. Nails, ears and face tidies can also be done without a bath, and you can usually wait with your dog while we do them.</p>
+<main id="top">
+  <section class="show" aria-label="One dog from matted to finished">
+    <div class="pin">
+      <picture class="still"><source type="image/avif" srcset="dog/m/before.avif"><img src="dog/m/before.webp" alt="" width="1296" height="1368" fetchpriority="high"></picture>
+      <canvas id="dog" role="img" aria-label="A fluffy white dog with a round head looks at you. As you scroll, the same dog is matted, bathed, blown dry, scissored and finished."></canvas>
+      <ol class="caps">
+        <li class="c0 on"><h1>Dog and cat grooming</h1><div class="low"><p>By appointment, one animal at a time. <span class="do">Stroke the coat to brush it.</span></p><button type="button" id="brush">Brush it for me</button></div></li>
+        <li class="c1"><h2>Matted</h2><p>Comb behind the ears, down to the skin. If the comb stops, there is a mat. We ring you before doing anything that costs more.</p><p class="cost"><b>$15</b> per quarter hour</p></li>
+        <li class="c2"><h2>Bath</h2><p>Shampoo and conditioner are part of every groom. A flea bath and comb-through can be added.</p><p class="cost"><b>$22</b> flea bath, 20 min</p></li>
+        <li class="c3"><h2>Dryer</h2><p>Curls are brushed straight while they dry. Skip this and the cut comes out uneven.</p><p class="cost"><b>2 h</b> in all for a small curly dog</p></li>
+        <li class="c4"><h2>Scissors</h2><p>By hand for the face and feet, clippers for the body if you ask. We agree the length at the door.</p><p class="cost"><b>$85 to 125</b> curly coat, full groom</p></li>
+        <li class="c5"><h2>Done</h2><p>You get a message about twenty minutes before the end. Curly coats need this every four weeks, six at most.</p></li>
+        <li class="c6"><h2>Prices</h2>
+          <form id="ask">
+            <fieldset><legend class="sr">Coat</legend>
+              <label><input class="sr" type="radio" name="coat" value="0">Short</label><label><input class="sr" type="radio" name="coat" value="1">Long</label><label><input class="sr" type="radio" name="coat" value="2" checked>Curly</label><label><input class="sr" type="radio" name="coat" value="3">Cat</label>
+            </fieldset>
+            <fieldset id="sizes"><legend class="sr">Size</legend>
+              <label><input class="sr" type="radio" name="size" value="0" checked><span>Small</span></label><label><input class="sr" type="radio" name="size" value="1"><span>Medium</span></label><label><input class="sr" type="radio" name="size" value="2"><span>Large</span></label>
+            </fieldset>
+          </form>
+          <div id="answer" aria-live="polite"><p class="sum"><b>$85</b> <span>2 h</span></p><p class="what">Full groom with hand drying. Under 10 kg.</p><ul><li>Bath and conditioner for curls</li><li>Dried by hand and brushed straight</li><li>Scissor cut all over, face and feet</li><li>Nails trimmed, ears cleaned and plucked if needed</li></ul></div>
+        </li>
+      </ol>
+      <img id="cat" src="img/trim.jpg" alt="Ginger and white long-haired cat having its face trimmed with scissors" width="1100" height="939" loading="lazy" hidden>
     </div>
+    <span id="prices" tabindex="-1"></span>
+  </section>
+
+  <section class="extras wrap" id="extras">
+    <div><h2>Extras</h2><p>Add these to any groom. Nails, ears and face can also be done without a bath while you wait.</p><p class="soft">All prices and times on this page are samples for a demo.</p></div>
     <table>
-      <thead><tr><th scope="col">Service</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Nail trim</th><td>10 min</td><td>$15</td></tr>
-        <tr><th scope="row">Nails filed smooth <br class="small">after trimming</th><td>10 min</td><td>$8</td></tr>
-        <tr><th scope="row">Ear clean</th><td>5 min</td><td>$10</td></tr>
-        <tr><th scope="row">Face, feet and bottom tidy</th><td>25 min</td><td>$28</td></tr>
-        <tr><th scope="row">Teeth brushing, <br class="small">with a brush to take home</th><td>10 min</td><td>$14</td></tr>
-        <tr><th scope="row">De-shedding for heavy moulters</th><td>30 min</td><td>$25</td></tr>
-        <tr><th scope="row">Working out mats, <br class="small">per quarter hour</th><td>15 min</td><td>$15</td></tr>
-        <tr><th scope="row">Flea bath and comb-through</th><td>20 min</td><td>$22</td></tr>
-        <tr><th scope="row">Puppy first visit, <br class="small">under six months</th><td>30 min</td><td>$30</td></tr>
-      </tbody>
+      <tr><th scope="row">Nail trim</th><td>10 min</td><td>$15</td></tr>
+      <tr><th scope="row">Nails filed smooth</th><td>10 min</td><td>$8</td></tr>
+      <tr><th scope="row">Ear clean</th><td>5 min</td><td>$10</td></tr>
+      <tr><th scope="row">Face, feet and bottom tidy</th><td>25 min</td><td>$28</td></tr>
+      <tr><th scope="row">Teeth brushing, brush included</th><td>10 min</td><td>$14</td></tr>
+      <tr><th scope="row">De-shedding</th><td>30 min</td><td>$25</td></tr>
+      <tr><th scope="row">Puppy first visit, under six months</th><td>30 min</td><td>$30</td></tr>
     </table>
   </section>
 
   <section class="day" id="visit">
-    <img class="d-run" src="img/hero.jpg" alt="Curly white dog running towards the camera across grass" width="1400" height="934" loading="lazy">
-    <picture class="d-bath"><source media="(max-width:640px)" srcset="img/m-bath.jpg" width="1080" height="1208"><img src="img/bath.jpg" alt="Tan bulldog in a white bath while someone holds the shower head above it" width="1100" height="1650" loading="lazy"></picture>
-    <div class="d-text">
+    <img src="img/tub.jpg" alt="Brown dachshund standing up in an empty bath and looking at the camera" width="1100" height="1650" loading="lazy">
+    <div>
       <h2>On the day</h2>
-      <p>Walk your dog before you come and skip breakfast if the car makes them sick. Bring a treat they already like. We look at the coat together at the door and agree the length, because “short” means something different to everybody.</p>
-      <p>Then it is a bath, a towel, and a dryer on low. Curly dogs are brushed straight while they dry, otherwise the cut comes out uneven. Scissors for the face and feet, clippers for the body if you asked for them. Dogs that get worried have a break in the yard and we carry on after.</p>
-      <p>We send you a message about twenty minutes before the end. There is no charge for being a bit late, but we close at six and nobody wants to be the last one here.</p>
-    </div>
-    <img class="d-tub" src="img/tub.jpg" alt="Brown dachshund standing up in an empty bath and looking at the camera" width="1100" height="1650" loading="lazy">
-    <div class="d-cats">
-      <img class="small" src="img/m-trim.jpg" alt="Ginger and white long-haired cat having its face trimmed with scissors" width="870" height="720" loading="lazy">
-      <h2>Bringing a cat</h2>
-      <p>Cats come on Wednesday mornings, when there are no dogs in the building. Bring yours in a carrier with a towel that smells of home. If a cat is too upset to go on, we stop, and you only pay for the time we used.</p>
+      <p>Walk your dog first, and skip breakfast if the car makes them sick. Bring a treat they already like.</p>
+      <p>A worried dog gets a break in the yard, then we carry on. Being a bit late costs nothing, but we close at six.</p>
+      <h3>Bringing a cat</h3>
+      <p>Cats come on Wednesday mornings, when there are no dogs in the building. Bring a carrier and a towel that smells of home. If a cat is too upset, we stop, and you pay for the time used.</p>
     </div>
   </section>
 
   <section class="book" id="hours">
     <div>
-      <h2>Hours and booking</h2>
-      <p class="phone">(555) 010-0148</p>
-      <p>That is a sample number. Tell us the breed or your best guess, the weight, and when the coat was last cut. New clients usually wait about a week, Saturdays longer.</p>
-    </div>
-    <div>
-      <table class="hours">
-        <caption id="open-now">Opening hours</caption>
-        <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+      <h2>Hours</h2>
+      <table>
         <tr data-d="2,3,4,5,6"><th scope="row">Tuesday to Saturday</th><td>9 am to 6 pm</td></tr>
         <tr data-d="0"><th scope="row">Sunday</th><td>10 am to 3 pm</td></tr>
+        <tr data-d="1"><th scope="row">Monday</th><td>closed</td></tr>
       </table>
-      <p>48 Sample Street, Riverside (made-up address). You can park outside for fifteen minutes to drop off.</p>
+      <p class="phone">(555) 010-0148</p>
+      <p>A sample number. Tell us the breed, the weight and when the coat was last cut. New clients wait about a week, Saturdays longer.</p>
+      <p>48 Sample Street, Riverside (made-up address). You can park outside for fifteen minutes.</p>
     </div>
+    <img src="img/end.webp" alt="The same white dog, finished, with a blue bandana" width="1200" height="1000" loading="lazy">
   </section>
 </main>
 
-<footer>
-  <p><strong>Good Boy Grooming is a fictional demo, not a real business.</strong> The name, address, phone number, hours, services and prices are samples.</p>
-  <p>Photos from <a href="https://unsplash.com">Unsplash</a>, listed in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
+<footer class="wrap">
+  <p><strong>Good Boy Grooming is a fictional demo, not a real business.</strong> The name, address, phone number, hours, services and prices are samples. The dog is a 3D model made for this page. Photos from <a href="https://unsplash.com">Unsplash</a>, listed in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<script src="need.js?v=3" defer></script>
+<script src="prices.js?v=6"></script>
+<script src="dog.js?v=7" defer></script>
 </body>
 </html>

@@ -1,16 +1,22 @@
 Good Boy Grooming: fictional demo
 
+The dog, the brush, the comb, the shower, the dryer, the scissors and the scarf are 3D models made for this page and rendered with Blender (src/blend). No outside models, textures or light pictures. No AI-generated images.
+
 Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
 https://unsplash.com/license
-Downloaded 2026-12-21. All are free (non-Unsplash+) photos. No AI-generated images.
+Downloaded 2026-12-21. All are free (non-Unsplash+) photos.
 
+tub.jpg    / @zakneilson              / https://unsplash.com/photos/nNB8h2xG3Z0
+trim.jpg   / @rebaspike (cropped)     / https://unsplash.com/photos/4y7030O1XPQ
+
+In the folder, no longer used by the page:
 hero.jpg   / @joeyc                   / https://unsplash.com/photos/qO-PIF84Vxg
 bath.jpg   / @dogflirt                / https://unsplash.com/photos/xypTOFe_hqc
 dry.jpg    / @hayffield               / https://unsplash.com/photos/ZVdZw2p08y4
-trim.jpg   / @rebaspike (cropped)     / https://unsplash.com/photos/4y7030O1XPQ
 ready.jpg  / @victor_vector           / https://unsplash.com/photos/N04FIfHhv_k
-tub.jpg    / @zakneilson              / https://unsplash.com/photos/nNB8h2xG3Z0
 sink.jpg   / @kristinbrownphotography / https://unsplash.com/photos/EpEvR6UHHP4
 corgi.jpg  / @alvannee                / https://unsplash.com/photos/eoqnr8ikwFE
+scene.js, dog.bin: the earlier dog; scene.js contains three.js r187, MIT License, https://threejs.org
+img/light.webp: light panorama from Poly Haven, CC0, https://polyhaven.com (made smaller)
 
 Font: Rubik (SIL Open Font License, via Google Fonts)
