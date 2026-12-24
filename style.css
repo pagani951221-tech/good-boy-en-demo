@@ -57,6 +57,7 @@ canvas{opacity:0;transition:opacity .35s;touch-action:pan-y;-webkit-tap-highligh
 .caps .c0 p{font-size:1.25rem;line-height:1.4;max-width:18em;margin-bottom:22px}
 .caps :is(.c2,.c4){left:auto;right:var(--pad);width:31vw}
 .caps :is(.c2,.c4) p{max-width:21em}
+@media (min-aspect-ratio:95/100) and (max-aspect-ratio:3/2){.caps .c1{width:28vw}}/* tablets: clear of the comb */
 .cost{font-size:1.125rem}
 .cost b{font-size:1.9rem;letter-spacing:-.03em;margin-right:.25em}
 

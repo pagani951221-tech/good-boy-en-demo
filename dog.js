@@ -172,7 +172,7 @@ void main(){float i=float(gl_InstanceID),a=h(i+1.),b=h(i+31.),c=h(i+77.),d=h(i+1
     // the brush, in a hand or by itself
     if (hand.on > .01) { const o = 1 - hand.on; put('brush', hand.X + (hand.a > 0 ? 1 : -1) * o * 3, hand.Z - o * 4, .62 * (1 + .1 * o), hand.a - .40, hand.on, .8 + o); }
     // the comb goes down behind the ear, meets the mat, pulls, comes back
-    const co = ss(.62, .92, f) * ss(1.30, 1.12, f); if (co > .01) { const s = comb(); put('comb', s.x - (1 - co) * 9, s.z, (port ? .50 : .46) * (1 + .05 * s.up), s.a, co, .5 + s.up); }
+    const co = ss(.62, .92, f) * ss(1.30, 1.12, f); if (co > .01) { const s = comb(); put('comb', s.x - (1 - co) * 9, s.z, (port ? .50 : W < H * 1.5 ? .40 : .46) * (1 + .05 * s.up), s.a, co, .5 + s.up); }
     // shower
     const sh = ss(1.22, 1.44, f) * ss(2.30, 2.10, f); if (sh > .01 && T.shower) { const x = port && W < 600 ? 1.7 + 5 * (1 - sh) : -.3, y = 11.9 + 9 * (1 - sh) + .12 * sin(t * 1.3); gl.useProgram(rain.p); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); const r = rain.u; gl.uniform4f(r.V, C.u * dpr, C.x * dpr, C.y * dpr, 0); gl.uniform4f(r.N, x + .3, y - .7, 2.7, ss(.75, 1, sh)); gl.uniform2f(r.S, cv.width, cv.height); gl.uniform1f(r.T, t); gl.uniform1f(r.top, lp(5.4, 7.9, i == 1 ? ss(.7, .95, u) : 1 - ss(.05, .2, u))); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, 170); put('shower', x, y, .66, .03 * sin(t * .9) - (port ? .1 : 0), 1); }
     // dryer
