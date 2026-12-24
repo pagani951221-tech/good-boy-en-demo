@@ -20,3 +20,13 @@ scene.js, dog.bin: the earlier dog; scene.js contains three.js r187, MIT License
 img/light.webp: light panorama from Poly Haven, CC0, https://polyhaven.com (made smaller)
 
 Font: Rubik (SIL Open Font License, via Google Fonts)
+
+Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-24
+hero  / @joeyc                   / https://unsplash.com/photos/qO-PIF84Vxg
+ready / @victor_vector           / https://unsplash.com/photos/N04FIfHhv_k
+bath  / @dogflirt                / https://unsplash.com/photos/xypTOFe_hqc
+sink  / @kristinbrownphotography / https://unsplash.com/photos/EpEvR6UHHP4
+dry   / @hayffield               / https://unsplash.com/photos/ZVdZw2p08y4
+trim  / @rebaspike               / https://unsplash.com/photos/4y7030O1XPQ
+corgi / @alvannee                / https://unsplash.com/photos/eoqnr8ikwFE
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words. No AI-generated images.

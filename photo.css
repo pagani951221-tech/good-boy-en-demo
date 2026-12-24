@@ -1,0 +1,50 @@
+/* photo version, shared. --n = number of pictures less one; --bh = height of the panel at the bottom, 0px = words lie on the picture */
+.photo .pv{position:relative;overflow:clip;padding:0;margin:0;height:calc(100vh + var(--n)*64vh);height:calc(100svh + var(--n)*64svh);display:flex;flex-direction:column}
+/* 60px more than the screen: no gap when the phone hides its address bar; the margin keeps it in place at the last picture */
+.pw{position:sticky;top:0;flex:none;margin-bottom:-60px;height:calc(100vh - var(--bh,0px) + 60px);height:calc(100svh - var(--bh,0px) + 60px);overflow:clip;container-type:size;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.photo .skip{position:absolute;left:-999px}.photo .skip:focus{left:8px;top:8px;z-index:30;padding:12px 16px;background:#fff;color:#111}
+.ps{position:absolute;inset:0;overflow:hidden;visibility:hidden;isolation:isolate;background:var(--w,#999)}.ps.on{visibility:visible}
+.ps img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;color:transparent;-webkit-user-drag:none}
+.cut{pointer-events:none}
+/* words: place and size in cqw/cqh, the m ones for phones; --b counts from the visible lower edge */
+.pt{position:absolute;margin:0;color:var(--k,#fff);white-space:nowrap;left:var(--x,auto);right:var(--r,auto);top:var(--y,auto);bottom:calc(var(--b,auto) + 60px);font-size:var(--s)}.pt span{display:block}
+.fx{position:absolute;inset:0;z-index:3;pointer-events:none}.fx .fxl{position:absolute;overflow:hidden;will-change:transform}.fx .fxh{position:absolute;inset:0;will-change:transform}
+.pb{position:sticky;bottom:0;z-index:5;margin-top:auto;height:var(--bh,0px)}
+.py>*{position:absolute;opacity:0;visibility:hidden;transition:opacity .18s,visibility 0s .18s}.py>.on{opacity:1;visibility:visible;transition:opacity .45s .3s}
+.pn{display:flex}.pn button{min-width:44px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+/* the strip that leads to the other version */
+.ver{display:flex;align-items:center;gap:2px;height:44px;border-radius:0;padding:0 var(--vg,20px);background:var(--vb,#fff);color:var(--vk,#222);font-size:15px;line-height:1}
+/* many sites hide their nav links on phones; this strip must stay */
+.photo nav.ver a{display:inline-flex}.ver span{margin-right:auto}.ver a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:inherit;text-decoration:none}.ver a:last-child{margin-right:-10px}.ver a[aria-current]{font-weight:var(--vw,600);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}.ver a:hover{text-decoration:underline;text-underline-offset:7px}
+@media(max-aspect-ratio:1/1){.photo .pv{height:calc(100vh + var(--n)*70vh);height:calc(100svh + var(--n)*70svh)}.pt{left:var(--mx,auto);right:var(--mr,auto);top:var(--my,auto);bottom:calc(var(--mb,auto) + 60px);font-size:var(--ms)}}
+/* tablets held upright, and phones held sideways: the same words, smaller */
+@media(max-aspect-ratio:1/1) and (min-width:600px){.pt{font-size:calc(var(--ms)*.76)}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){.pt{font-size:calc(var(--s)*.68)}.ps:first-child .pt{top:max(var(--y),68px)}}
+
+/* ── Good Boy: photos */
+body{--vb:#fff;--vk:#161B2E;--vg:clamp(18px,3.4vw,56px)}
+.photo header{top:44px;position:absolute;color:var(--hk)}
+.pt{font-family:Rubik,Arial,sans-serif;font-weight:700;letter-spacing:-.05em;line-height:.88}
+.pt.s{font-weight:500;letter-spacing:-.01em;line-height:1.3;font-size:clamp(1.25rem,1.8cqw,2rem)}
+.pv{--sb:150px;--bb:calc(196px + 4cqw)}
+.sh::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 76% at 6% 8%,rgba(22,27,46,.76),rgba(22,27,46,.58) 54%,transparent),radial-gradient(56% 52% at 4% 86%,rgba(22,27,46,.9),rgba(22,27,46,.6) 55%,transparent);pointer-events:none}
+.ps.dry::after{background:radial-gradient(88% 66% at 8% 78%,rgba(22,27,46,.84),rgba(22,27,46,.56) 56%,transparent)}
+.ps .pt{z-index:1}.ps .cut img{z-index:2}
+/* a collar across the picture; the buttons are its tags */
+.collar{position:absolute;left:0;right:0;bottom:3svh;height:100px;padding-left:calc(3.4vw + 4px);gap:22px;align-items:flex-start}
+.collar::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(transparent 4px,rgba(255,255,255,.5) 4px 5.5px,transparent 5.5px 16.5px,rgba(255,255,255,.5) 16.5px 18px,transparent 18px),#1F3FC4;box-shadow:0 3px 10px rgba(22,27,46,.3)}
+.collar button{position:relative;width:66px;height:90px;transform-origin:50% 11px;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.collar button::before{content:"";position:absolute;left:50%;top:9px;width:20px;height:24px;margin-left:-10px;border:3.5px solid #e6eaf5;border-radius:50%;box-shadow:0 1px 3px rgba(22,27,46,.5)}
+.collar img{position:absolute;left:2px;top:27px;width:62px;height:62px;border-radius:50%;border:4px solid #fff;box-shadow:0 5px 14px rgba(22,27,46,.35)}
+.collar [aria-pressed=true]{transform:scale(1.22)}.collar [aria-pressed=true] img{border-color:#1F3FC4}
+@media(hover:hover){.collar button:hover{transform:rotate(-9deg)}.collar [aria-pressed=true]:hover{transform:scale(1.22) rotate(-7deg)}}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);gap:28px 4vw;align-items:center;padding-top:clamp(56px,7vw,120px);padding-bottom:clamp(56px,7vw,120px)}
+.ask figure{position:relative;margin:0}.ask figure img{width:100%;height:auto;border-radius:22px}.ask #cat{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;border-radius:22px}.ask #cat[hidden]{display:none}.ask #cat img{width:100%;height:100%;object-fit:cover}
+@media(max-aspect-ratio:1/1){
+  .sh::after{background:linear-gradient(rgba(22,27,46,.7),rgba(22,27,46,.5) 28%,transparent 46%,transparent 52%,rgba(22,27,46,.8) 72%,rgba(22,27,46,.88))}
+  .ps.dry::after{background:linear-gradient(transparent 36%,rgba(22,27,46,.6) 58%,rgba(22,27,46,.84))}
+  .pt.s{font-size:clamp(1.2rem,2.5cqw,1.7rem)}
+  .collar{bottom:max(6px,env(safe-area-inset-bottom));height:92px;padding:0;gap:min(12px,2.8vw);justify-content:center}.collar button{width:58px;height:82px}.collar img{width:54px;height:54px}
+  .ask{display:block}.ask figure{margin-top:26px}
+}
+@media(max-height:520px) and (min-aspect-ratio:1/1){.collar{bottom:6px;height:78px;gap:14px}.collar button{width:52px;height:74px}.collar img{width:48px;height:48px}.collar [aria-pressed=true],.collar [aria-pressed=true]:hover{transform:scale(1.12)}.pv{--sb:94px;--bb:160px}}
